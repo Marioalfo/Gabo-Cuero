@@ -453,7 +453,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 
 <button id="wa" style="position:fixed;right:16px;bottom:16px;z-index:99;background:#1f6f43;color:#fff;padding:14px 20px;border-radius:999px;font-weight:700">Pedir por WhatsApp</button>
-<script>const TEL='56900000000'; // reemplazar por el número del taller
+<script>const TEL='56995467602'; // reemplazar por el número del taller
 document.getElementById('wa').onclick=()=>{let c=[];try{c=JSON.parse(sessionStorage.getItem('gabo_cart'))||[]}catch(e){}
 if(!c.length){document.getElementById('wa').textContent='Agrega un producto primero';return}
 const total=c.reduce((s,i)=>s+i.price*i.qty,0);
